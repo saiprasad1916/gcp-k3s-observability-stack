@@ -1,4 +1,4 @@
-##GCP K3s Observability Stack 
+## GCP K3s Observability Stack 
 
 ## 1. Project Overview
 
