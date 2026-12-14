@@ -1,0 +1,27 @@
+# Credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Kubernetes credentials
+.kube/
+.kubeconfig
+
+# SSH credentials
+.ssh/
+
+# Docker image archives
+*.tar
+
+# Temporary files
+*.log
+*.tmp
+
+# Cache and local system files
+.cache/
+snap/
+__pycache__/
+*.pyc
+
+# Git
+.git/
